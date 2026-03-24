@@ -13,6 +13,11 @@ kotlin {
     jvm("desktop")
 
     sourceSets {
+        val commonMain by getting {
+            dependencies {
+                implementation("org.jetbrains.compose.components:components-resources:1.10.3")
+            }
+        }
         val desktopMain by getting {
             dependencies {
                 implementation(compose.desktop.currentOs)
