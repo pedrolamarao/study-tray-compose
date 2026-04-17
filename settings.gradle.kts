@@ -14,4 +14,4 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "study-tray-compose"
+rootProject.name = "study"

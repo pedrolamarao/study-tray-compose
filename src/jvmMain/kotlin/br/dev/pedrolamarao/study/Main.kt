@@ -1,8 +1,10 @@
+package br.dev.pedrolamarao.study
+
 import androidx.compose.ui.window.Tray
 import androidx.compose.ui.window.application
-import br.dev.purpura.study.study_tray_compose.generated.resources.Res
-import br.dev.purpura.study.study_tray_compose.generated.resources.icon
 import org.jetbrains.compose.resources.painterResource
+import study.generated.resources.Res
+import study.generated.resources.icon
 
 fun main() = application {
     Tray(
