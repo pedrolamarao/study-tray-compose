@@ -1,0 +1,5 @@
+= study-compose-tray
+:author: Pedro Lamarão <pedro.unglue658@passinbox.com>
+:icons: font
+
+Estudo sobre integração de apps Compose Multiplatform na "bandeja" do shell gráfico.
